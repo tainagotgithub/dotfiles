@@ -1,0 +1,21 @@
+[user]
+        email = your_email@example.com
+        name = Your Name
+[core]
+    pager = delta
+
+[interactive]
+    diffFilter = delta --color-only
+
+[delta]
+    navigate = true
+    side-by-side = true
+    line-numbers = true
+
+[merge]
+    conflictstyle = zdiff3
+
+[alias]
+        new = "!f() { git pull && git checkout -b $1;}; f"
+[push]
+        autoSetupRemote = true
